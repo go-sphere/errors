@@ -204,3 +204,7 @@ an HTTP adapter.
 - `500`: Internal Server Error - Server-side error
 - `502`: Bad Gateway - External service error
 - `503`: Service Unavailable - Service temporarily down
+
+## License
+
+**errors** is released under the MIT license. [See LICENSE](LICENSE) for details.
